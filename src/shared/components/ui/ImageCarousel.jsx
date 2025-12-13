@@ -56,7 +56,7 @@ export default function ImageCarousel({ images = [] }) {
       </div>
 
       {/* Dots Indicator */}
-      <div className="absolute bottom-28 w-full flex justify-center gap-2">
+      <div className="absolute bottom-24 w-full flex justify-center gap-2">
         {images.map((_, i) => (
           <button
             key={i}
