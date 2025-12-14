@@ -74,13 +74,13 @@ export default function Footer() {
                     href="tel:+6661095155"
                     className="text-gray-400 hover:text-white transition-colors duration-200"
                   >
-                    +66 610915155 (Thai/English)
+                    +66 610000000 (Thai/English)
                   </a>
                   <a
                     href="tel:+66925676621"
                     className="text-gray-400 hover:text-white transition-colors duration-200"
                   >
-                    +66 92 5676621 (English/Russian)
+                    +66 92 5000000 (English/Russian)
                   </a>
                 </div>
               </li>
@@ -90,7 +90,7 @@ export default function Footer() {
                   href="https://wa.me/6661095155"
                   className="text-gray-400 hover:text-white transition-colors duration-200"
                 >
-                  WhatsApp: +66 610915155
+                  WhatsApp: +66 610000000
                 </a>
               </li>
             </ul>
